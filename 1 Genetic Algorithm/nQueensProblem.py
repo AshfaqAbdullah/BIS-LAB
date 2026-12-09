@@ -1,6 +1,3 @@
-
-#Random solutions → evaluate → select → crossover → mutate → repeat → N-Queens solution.
-
 import random
 
 def random_chromosome(size): #making random chromosomes 
